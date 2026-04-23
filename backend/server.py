@@ -52,3 +52,6 @@ def contact(data: Contact):
 @app.get("/api/leads")
 def get_leads():
     return leads
+import os
+
+port = int(os.environ.get("PORT", 10000))
